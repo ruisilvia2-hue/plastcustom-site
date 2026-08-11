@@ -1,0 +1,149 @@
+# Implementação da Central de Conteúdo (Blog) - Plastcustom
+
+Quero adicionar ao site da Plastcustom uma **Central de Conteúdo (Blog)** moderna, profissional e totalmente otimizada para SEO.
+
+## Objetivo
+
+O blog deve posicionar a Plastcustom como uma referência em sacolas plásticas personalizadas e embalagens para empresas, gerando tráfego orgânico através do Google e aumentando a conversão de visitantes em solicitações de orçamento.
+
+O design deve seguir a identidade visual do restante do site, utilizando um layout limpo, moderno e responsivo.
+
+---
+
+## Página principal do Blog
+
+Criar uma página com:
+
+* Banner principal com o título:
+  **Central de Conteúdo**
+
+* Subtítulo:
+  *Artigos, guias e dicas para ajudar sua empresa a escolher as melhores soluções em sacolas plásticas personalizadas.*
+
+Logo abaixo, exibir uma grade de artigos em formato de cards contendo:
+
+* Imagem destacada
+* Categoria
+* Título
+* Resumo
+* Data de publicação
+* Tempo estimado de leitura
+* Botão "Ler artigo"
+
+Adicionar paginação e opção "Carregar mais".
+
+---
+
+## Barra de pesquisa
+
+Adicionar uma pesquisa para encontrar artigos por palavra-chave.
+
+---
+
+## Categorias
+
+Criar as seguintes categorias:
+
+* Sacolas Personalizadas
+* Embalagens para Empresas
+* Guias de Compra
+* Marketing
+* Sustentabilidade
+* Mercado
+* Dicas
+
+---
+
+## Página do artigo
+
+Cada artigo deverá conter:
+
+* Imagem de destaque
+* Categoria
+* Título (H1)
+* Data
+* Tempo de leitura
+* Índice automático
+* Conteúdo formatado
+* Imagens ao longo do artigo
+* Destaques em caixas informativas
+* Lista de tópicos
+* FAQ no final
+* Botões de compartilhamento
+* Artigos relacionados
+* Chamada para orçamento da Plastcustom ao final da página
+
+---
+
+## SEO
+
+O sistema deve gerar automaticamente:
+
+* Meta Title
+* Meta Description
+* URL amigável
+* Open Graph
+* Twitter Cards
+* Schema.org (Article)
+* Breadcrumb
+* Sitemap
+* Canonical URL
+
+As páginas devem ter excelente desempenho no Google PageSpeed.
+
+---
+
+## CTA
+
+Ao final de todos os artigos adicionar uma seção como:
+
+### Precisa de sacolas plásticas personalizadas?
+
+Nossa equipe pode ajudar você a escolher o modelo ideal para sua empresa.
+
+Botão:
+
+**Solicitar Orçamento**
+
+---
+
+## Sugestão de artigos iniciais
+
+Criar os seguintes artigos como rascunhos:
+
+* Como escolher a sacola plástica ideal para sua empresa
+* Sacola alça camiseta ou alça vazada: qual a diferença?
+* Alta densidade ou baixa densidade: qual escolher?
+* Como definir o tamanho ideal da sacola personalizada
+* Como uma embalagem personalizada fortalece sua marca
+* Como reduzir custos com embalagens
+* Embalagens para supermercados: guia completo
+* Embalagens para farmácias
+* Embalagens para lojas de roupas
+* Embalagens para restaurantes
+* Como criar uma identidade visual para sua embalagem
+* Erros mais comuns ao comprar sacolas personalizadas
+* Como funciona o processo de personalização
+* Tendências do mercado de embalagens
+* Perguntas frequentes sobre sacolas plásticas personalizadas
+
+Não criar artigos fictícios nem cases de sucesso inventados. Todo o conteúdo deve ser educativo, técnico e baseado em boas práticas do setor.
+
+---
+
+## Performance
+
+O blog deve ser:
+
+* Responsivo
+* Muito rápido
+* Otimizado para SEO
+* Fácil de navegar
+* Fácil de administrar
+* Compatível com futuras integrações de IA para geração de conteúdo
+
+---
+
+## Objetivo final
+
+Quero que a Central de Conteúdo transmita autoridade e profissionalismo, aumentando a confiança dos visitantes e ajudando a Plastcustom a conquistar melhores posições nos mecanismos de busca. O visual deve ser elegante, moderno e consistente com o restante do site.
